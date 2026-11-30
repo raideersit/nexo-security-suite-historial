@@ -89,12 +89,17 @@ Todo cambio sigue el mismo camino: **vista previa → token → aprobación con 
 
 El repositorio es a la vez un vault de Obsidian. Ábrelo con Obsidian para navegar los documentos con grafo y backlinks, o léelos como markdown normal.
 
-| Documento                                           | Qué contiene                                                                |
+Los documentos de diseño de cada módulo están en [`docs/diseno/`](docs/diseno/):
+
+| Documento | Qué contiene |
 | --------------------------------------------------- | --------------------------------------------------------------------------- |
-| `Salida 0 - Arquitectura general del sistema.md`    | Módulos, IPC, tabla de las 20 funciones, fases                              |
-| `Salida 6 - Analisis de viabilidad del proyecto.md` | **Léelo antes de programar nada**: horas reales, costos, 13 riesgos legales |
-| `Salida 5 - Modulo de reportes y visualizacion.md`  | Esquema de notas, formato YAML, seguridad del vault                         |
-| `Salida 4 - Modulo de limpieza y optimizacion.md`   | Los 6 submódulos, rutas de Windows, guardia de rutas                        |
+| [`Salida 0 - Arquitectura general del sistema.md`](docs/diseno/Salida%200%20-%20Arquitectura%20general%20del%20sistema.md) | Módulos, IPC, tabla de las 20 funciones, fases |
+| [`Salida 6 - Analisis de viabilidad del proyecto.md`](docs/diseno/Salida%206%20-%20Analisis%20de%20viabilidad%20del%20proyecto.md) | **Léelo antes de programar nada**: horas reales, costos, 13 riesgos legales |
+| [`Salida 1 - Modulo de proteccion contra amenazas.md`](docs/diseno/Salida%201%20-%20Modulo%20de%20proteccion%20contra%20amenazas.md) | Submódulos de Threats: USN, ClamAV, señuelos, firewall, alertas, VPN |
+| [`Salida 2 - Modulo de privacidad y navegacion.md`](docs/diseno/Salida%202%20-%20Modulo%20de%20privacidad%20y%20navegacion.md) | VPN WireGuard, cámara/mic, anti-phishing, extensión de navegador |
+| [`Salida 3 - Modulo de identidad y cuentas.md`](docs/diseno/Salida%203%20-%20Modulo%20de%20identidad%20y%20cuentas.md) | Bóveda cifrada, HIBP k-anonymity, autocompletado, host nativo |
+| [`Salida 4 - Modulo de limpieza y optimizacion.md`](docs/diseno/Salida%204%20-%20Modulo%20de%20limpieza%20y%20optimizacion.md) | Los 6 submódulos, rutas de Windows, guardia de rutas |
+| [`Salida 5 - Modulo de reportes y visualizacion.md`](docs/diseno/Salida%205%20-%20Modulo%20de%20reportes%20y%20visualizacion.md) | Esquema de notas, formato YAML, seguridad del vault |
 
 
 ---
