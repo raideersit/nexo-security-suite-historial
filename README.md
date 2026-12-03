@@ -106,7 +106,13 @@ Los documentos de diseño de cada módulo están en [`docs/diseno/`](docs/diseno
 
 ## Compilar y ejecutar
 
-Requisitos: **.NET 8 SDK**. Opcional: Visual Studio 2022 con el workload *.NET desktop development*, útil para depurar la bandeja y la ventana principal en Windows. No se necesita ningún driver: el driver de kernel quedó fuera de alcance.
+### Instalador (Windows)
+
+`tools\Instalador\construir-instalador.ps1` publica el código autocontenido (no hace falta tener .NET en el equipo destino) y genera `Nexo-Setup-<versión>.exe` con [Inno Setup 6](https://jrsoftware.org/isinfo.php) (gratuito: `winget install JRSoftware.InnoSetup`). El instalador pide administrador, copia Nexo a `Archivos de programa\Nexo`, registra el servicio (inicio manual) y la bandeja, y crea el acceso directo en el menú Inicio. Al desinstalar no borra tus datos ni las copias de seguridad. No está firmado, así que SmartScreen avisará de «editor desconocido».
+
+### Requisitos para compilar
+
+Requisitos: **.NET 10 SDK**. Opcional: Visual Studio 2022 con el workload *.NET desktop development*, útil para depurar la bandeja y la ventana principal en Windows. No se necesita ningún driver: el driver de kernel quedó fuera de alcance.
 
 ```
 dotnet build NexoAntivirus.sln
